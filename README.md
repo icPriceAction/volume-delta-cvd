@@ -14,10 +14,10 @@ A specialized Indicator engineered for Price Action and Order Flow trading. It p
 
 Watch the complete breakdown of parameters, price action context, and chart examples on YouTube:
 
-[![Watch the Video](assets/preview-cvd.png)](https://youtube.com/@icPriceAction)
-[![Watch the Video](assets/preview-delta.png)](https://youtube.com/@icPriceAction)
+[![Watch the Video](assets/preview-cvd.png)](https://youtu.be/8lLtub3CDV0)
+[![Watch the Video](assets/preview-delta.png)](https://youtu.be/8lLtub3CDV0)
 
-> **[▶ Click here to watch the full YouTube walkthrough](https://youtube.com/@icPriceAction)**
+> **[▶ Click here to watch the full YouTube walkthrough](https://youtu.be/8lLtub3CDV0)**
 
 ---
 
